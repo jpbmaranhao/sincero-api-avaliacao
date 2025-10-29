@@ -1,1 +1,1 @@
-# sincero-api-avaliacao
+# sincero-api
